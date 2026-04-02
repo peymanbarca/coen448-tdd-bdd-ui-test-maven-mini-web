@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capstone Discovery | Explore Research Metadata</title>
+    <meta name="description" content="A modern web portal for discovering student and faculty research projects.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Capstone Discovery</h1>
+            <p class="subtitle">Locate the future of research metadata, today.</p>
+        </header>
+
+        <section class="search-section">
+            <div class="search-bar">
+                <input type="text" id="search-input" placeholder="Search by title, author, or supervisor..." autocomplete="off">
+                <button id="search-btn" class="search-btn">Search</button>
+            </div>
+        </section>
+
+        <main id="projectsGrid" class="projects-grid">
+            <!-- Projects will dynamically appear here -->
+            <div class="loading">Discovering researchers...</div>
+        </main>
+    </div>
+
+    <script src="js/discover.js"></script>
+</body>
+</html>

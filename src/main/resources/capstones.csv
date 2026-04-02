@@ -1,0 +1,11 @@
+ID,Title,Author,Supervisor,Year,Abstract,Link,Location
+1,AI-Driven Traffic Optimization,Jane Doe,Dr. Smith,2023,A study on using reinforcement learning to optimize urban traffic flow.,https://example.com/capstone1,Building A - Lab 101
+2,Blockchain for Healthcare Records,John Smith,Dr. Brown,2022,Implementing a decentralized ledger for secure patient data management.,https://example.com/capstone2,Building B - Room 204
+3,Smart Irrigation System using IoT,Alice Wong,Dr. Garcia,2023,An automated irrigation system that responds to soil moisture levels.,https://example.com/capstone3,Greenhouse 1
+4,Cybersecurity in Smart Grids,Bob Johnson,Dr. Miller,2021,Analyzing vulnerabilities in modern electrical grids and proposing defenses.,https://example.com/capstone4,Main Hall - Sec Lab
+5,NLP for Legal Document Analysis,Charlie Brown,Dr. Davis,2023,Using Large Language Models to summarize and classify legal contracts.,https://example.com/capstone5,Library - AI Center
+6,AR-Based Education Assistant,David Lee,Dr. Wilson,2022,A mobile application that uses Augmented Reality to enhance primary school learning.,https://example.com/capstone6,EdTech Studio
+7,Sustainable Energy Forecasting,Emma Green,Dr. Martinez,2023,Predicting solar and wind energy output using historical weather patterns.,https://example.com/capstone7,Renewables Lab
+8,Gesture-Controlled Robotic Arm,Frank White,Dr. Anderson,2021,A robotic arm that mimics human hand gestures in real-time.,https://example.com/capstone8,Robotics Hub
+9,Quantum Cryptography Simulation,Grace Kim,Dr. Taylor,2023,Evaluating the security of post-quantum cryptographic algorithms.,https://example.com/capstone9,Physics Block
+10,Autonomous Underwater Vehicle for Reef Monitoring,Henry Chen,Dr. Thomas,2022,Designing an AUV to monitor coral reef health using computer vision.,https://example.com/capstone10,Marine Science Station
