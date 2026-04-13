@@ -30,7 +30,7 @@ class SeleniumUITest {
 
         WebDriverManager.chromedriver().setup();
         ChromeOptions options = new ChromeOptions();
-        options.addArguments("--headless");
+//        options.addArguments("--headless");
         options.addArguments("--no-sandbox");
         options.addArguments("--disable-dev-shm-usage");
         driver = new ChromeDriver(options);
@@ -52,7 +52,7 @@ class SeleniumUITest {
     }
 
     @Test
-    void testSearchFunctionality() {
+    void testSearchFunctionality() throws InterruptedException {
         driver.get("http://localhost:8080");
 
         WebElement searchInput = wait.until(ExpectedConditions.presenceOfElementLocated(By.id("search-input")));
@@ -66,7 +66,10 @@ class SeleniumUITest {
         
         WebElement firstResultTitle = results.get(0).findElement(By.className("project-title"));
         assertTrue(firstResultTitle.getText().contains("Traffic"));
+        Thread.sleep(3000);
+
     }
+
 
     @Test
     void testNoResults() {

@@ -9,6 +9,7 @@ import org.junit.platform.suite.api.Suite;
 @Suite
 @IncludeEngines("cucumber")
 @SelectClasspathResource("features")
-@ConfigurationParameter(key = Constants.GLUE_PROPERTY_NAME, value = "com.capstone.discovery.bdd")
+// @ConfigurationParameter(key = Constants.GLUE_PROPERTY_NAME, value = "com.capstone.discovery.bdd")
+@ConfigurationParameter(key = Constants.PLUGIN_PROPERTY_NAME, value = "pretty,json:target/cucumber.json,html:target/cucumber-reports/index.html")
 public class RunCucumberTest {
 }
